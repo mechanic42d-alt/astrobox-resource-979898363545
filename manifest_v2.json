@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "冰蓝、湖蓝、明黄与淡紫四色数字分列两行。层层彩线从数字侧面延伸，呈现书页切面的层叠质感。\n\n上排读小时，下排读分钟。顶部显示月份缩写和日期，底部五格彩条和百分比显示剩余电量。各项数据随系统更新，息屏时以细线勾勒时间。",
+    "icon" : "media/icon.png",
+    "id" : "979898363545",
+    "name" : "叠色印记",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
